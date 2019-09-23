@@ -1,6 +1,9 @@
 # KPT
-aaaa
 
+## chika
+* K
+* P
+* T 
 
 
 
