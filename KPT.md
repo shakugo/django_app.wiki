@@ -1,9 +1,9 @@
 # KPT
 
 ## chika
-* K
-* P
-* T 
+* K: cloud9使えた
+* P: cloud9 使うのムズ
+* T : scrap box
 
 
 
