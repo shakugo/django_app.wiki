@@ -2,7 +2,7 @@
 
 ## chika
 * K: cloud9使えた
-* P: cloud9 使うのムズ
+* P: cloud9 使うのムズ、　docker周りのcommand 覚えてない
 * T : scrap box, channel tutorialやるぜ、　project機能使うよ（かんばんボード
 
 ## tohn
