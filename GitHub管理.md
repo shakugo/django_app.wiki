@@ -11,6 +11,7 @@
 - プルリクエストのコメントまたはコミットメッセージにfix #1やresolve #1とすると、自動でissuesがクローズする([参考](https://qiita.com/suzuki-hoge/items/3a568dff36fd981082ba#fixes-commit-pullrequest%E3%81%AE%E3%83%9E%E3%83%BC%E3%82%B8%E6%99%82%E3%81%ABissue%E3%82%92%E8%87%AA%E5%8B%95%E7%9A%84%E3%81%AB%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%BA%E3%81%99%E3%82%8B))
 - issuesがクローズすると、自動でkanbanがDoneに移動するように設定済み([参考](https://help.github.com/ja/articles/configuring-automation-for-project-boards))
 - プルリクエストを作成したら、Github Actionsが起動して、テスト実行する（希望）
+- テスト結果をSlack通知したい（遠い未来）
 - issuesにマイルストーンやlabelを設定すると進捗度が見れていい感じになる
 
 ## ブランチフロー
@@ -33,18 +34,35 @@
 ## コミット
 
 ### コミットメッセージ
-[種別] [概要]
+[verb] [object]
 
-#### 種別
-* fix：バグ修正
-* add：新規（ファイル）機能追加
-* update：機能修正（バグではない）
-* remove：削除（ファイル）
-* improve:リファクタリングとか
-* rename:改名
-* move:移動
+#### verb
+* 普段使う
+  * add：新規追加（ファイルor機能）
+  * fix：バグ修正
+  * update：機能修正（バグではない）
+  * remove：削除（ファイル）
+* 特別な時に使う
+  * rename:改名
+  * move:移動
+  * gitコマンド: merge, rebase, revert...
 
-#### 概要
+#### object 
+変更差分を具体的にかつ１行にまとめる。
+* ファイル名
+* 詳細機能名
+* 変更内容
+
+#### 記載例
+〇
+* fix test.py bugs about logout
+* add docler-compose.yml of mysql
+* update 
+×
+* fix test.py
+* add new.py
+* update redis
 
 ### コミット単位
-
+* 基本は機能や修正ごと（コミットメッセージが書けることを意識）
+* モブプロのときは、ドライバー交代時にも
