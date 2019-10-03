@@ -24,10 +24,10 @@
 
 ### 作業フロー
 - `develop`から`fix`または`feature`を切る（`fix/issues番号`または`feature/issues番号`など）
- - ブランチ名がfeature/1, feature/#1, feature/login#1とかいろいろ候補あり
+  - ブランチ名がfeature/1, feature/#1, feature/login#1とかいろいろ候補あり
 - 作業を進めながらcommitを作成する（コミットメッセージは要検討）
 - 実装が完了したら`% git pull --rebase origin develop`してからリモートにpush
- - コマンドについては--no-commitとかもあるから要検討
+  - コマンドについては--no-commitとかもあるから要検討
 - 作成したブランチから`develop`に対してプルリクエストを作成
 - レビュー後に`develop`にマージ
 
