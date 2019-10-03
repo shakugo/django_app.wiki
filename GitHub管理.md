@@ -7,7 +7,7 @@
 1. コードレビュー＆マージ
 
 ### 細かい話
-- プルリクエスト内のコメントや#issues番号を入れると相互リンクされる([参考](https://qiita.com/suzuki-hoge/items/3a568dff36fd981082ba#issue-link-pull-request-link-issue%E3%82%84pullrequest%E3%82%92%E7%B4%90%E4%BB%98%E3%81%91%E3%82%8B))
+- プルリクエスト内のbodyやコメントに#issues番号を入れると相互リンクされる([参考](https://qiita.com/suzuki-hoge/items/3a568dff36fd981082ba#issue-link-pull-request-link-issue%E3%82%84pullrequest%E3%82%92%E7%B4%90%E4%BB%98%E3%81%91%E3%82%8B))
 - プルリクエストのコメントまたはコミットメッセージにfix #1やresolve #1とすると、自動でissuesがクローズする([参考](https://qiita.com/suzuki-hoge/items/3a568dff36fd981082ba#fixes-commit-pullrequest%E3%81%AE%E3%83%9E%E3%83%BC%E3%82%B8%E6%99%82%E3%81%ABissue%E3%82%92%E8%87%AA%E5%8B%95%E7%9A%84%E3%81%AB%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%BA%E3%81%99%E3%82%8B))
 - issuesがクローズすると、自動でkanbanがDoneに移動するように設定済み([参考](https://help.github.com/ja/articles/configuring-automation-for-project-boards))
 - プルリクエストを作成したら、Github Actionsが起動して、テスト実行する（希望）
